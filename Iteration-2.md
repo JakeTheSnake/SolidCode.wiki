@@ -1,1 +1,1 @@
--
+Labbet blir väldigt skitigt visar det sig. JANITOR är även tillåtna om de har mer än 30 års anställning på anläggningen. Lägg till anställningsår som heltal på anställda och använd LabDate-klassen för att få ut nuvarande årtal.
