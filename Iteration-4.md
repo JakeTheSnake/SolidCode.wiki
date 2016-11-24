@@ -1,0 +1,1 @@
+Ledningen vill ha regler som gäller för personal oberoende av deras roll. Eftersom folk jobbar ihjäl sig är ingen tillåten på söndagar längre. Dessutom vill de att man ska ha jobbat minst 5 år för att få ha tillträde till labbet.
