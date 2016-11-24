@@ -1,0 +1,1 @@
+MECHANIC är tillåtna på lördagar för reparationer, och JUNIOR_SCIENTIST är välkommen på fredagar för att lära sig hur arbetet går till.
