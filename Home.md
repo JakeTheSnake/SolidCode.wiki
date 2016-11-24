@@ -15,3 +15,5 @@ Gör iterationerna en i taget. Tjuvkika inte!!
 [[Iteration 4]]
 
 [[Iteration 5]]
+
+[[Iteration 6]]
