@@ -1,0 +1,1 @@
+LabDate kan vi såklart inte använda, vi måste ju ha riktiga datum. Använd Java APIt för att få fram Day och Year istället.
