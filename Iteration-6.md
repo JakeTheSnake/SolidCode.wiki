@@ -1,0 +1,2 @@
+Implementera en panik-callback som kallas ifall det blir inbrott. Systemet ska då snabbt ge endast GUARD tillträde till labbet. Implementera en
+"kusten klar"-callback som återställer säkerhetssystemet.
